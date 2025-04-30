@@ -1,7 +1,6 @@
-## Llama2 13B
+# Llama2 13B
 
-25
-EXAMPLE  1
+## EXAMPLE  1
 Sentence Id:  135
 Below is an instruction that describes a task. Write a response that appropriately completes the request.
 
@@ -13,7 +12,7 @@ In addition to the typical [PROTEIN1] sigmaB [/PROTEIN1]-dependent, stress- and 
 ### Response:
 induced, response 
 ##############################################################################
-EXAMPLE  2
+## EXAMPLE  2
 Sentence Id:  115
 Below is an instruction that describes a task. Write a response that appropriately completes the request.
 
@@ -25,7 +24,7 @@ We overproduced and purified sigma(X) from Escherichia coli and demonstrate that
 ### Response:
 The key word that represents the interaction between the proteins which are tagged with [PROTEIN1] sigma(X) [/PROTEIN1] and [PROTEIN2] ypuN [/PROTEIN2
 ##############################################################################
-EXAMPLE  3
+## EXAMPLE  3
 Sentence Id:  131
 Below is an instruction that describes a task. Write a response that appropriately completes the request.
 

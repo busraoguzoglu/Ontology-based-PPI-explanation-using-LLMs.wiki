@@ -10,5 +10,6 @@ Todo:
 ### 09.06 - 16.06
 
 - Updated the wiki page to add project plan and explanations.
-- Running Llama2 13B fine-tuning on Google Colab (with A100)
+- Ran Llama2 13B fine-tuning on Google Colab (with A100)
+- Creating environement/script for Llama 3.1 fine-tuning test
 

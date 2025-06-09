@@ -34,4 +34,6 @@ Below is an instruction that describes a task. Write a response that appropriate
 The sigmaB-dependent promoter drives expression of yvyD under stress conditions and after glucose starvation, whereas a [PROTEIN1] sigmaH [/PROTEIN1]-dependent promoter is responsible for [PROTEIN2] yvyD [/PROTEIN2] transcription following amino acid limitation.
 
 ### Response:
-dependent, promoter 
+dependent, promoter
+
+# Llama3 8B

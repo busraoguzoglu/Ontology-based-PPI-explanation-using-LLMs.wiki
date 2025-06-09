@@ -33,7 +33,7 @@ Parameter-efficient fine-tuning using LoRA + 4-bit quantization
 ## 🚀 Phase 2: Model Benchmarking
  Run the same experiments using newer models:
 
-LLaMA 3
+LLaMA 3 -> Fine-tuning done
 
 LLaMA 4
 

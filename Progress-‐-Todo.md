@@ -12,6 +12,6 @@
 
 TODO:
 
-- Mistral, Qwen Fine-tuning
+- Mistral, Qwen Fine-tuning, llama 3.3 fine-tuning
 
 

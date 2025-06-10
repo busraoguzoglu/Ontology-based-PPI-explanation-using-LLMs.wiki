@@ -8,8 +8,10 @@
 - Updated the wiki page to add project plan and explanations.
 - Ran Llama2 13B fine-tuning on Google Colab (with A100)
 - Created environment/script for Llama 3.1 fine-tuning test. Ran the code for Llama 3.1 8B fine-tuning
+- Created environment/script for fine-tuning Llama 4. The model needs huge runtime memory, my environment is not enough, searching for solutions.
 
 TODO:
 
-- Create environment/script for fine-tuning Llama 4.
+- Mistral, Qwen Fine-tuning
+
 

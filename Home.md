@@ -33,13 +33,13 @@ Parameter-efficient fine-tuning using LoRA + 4-bit quantization
 ## 🚀 Phase 2: Model Benchmarking
  Run the same experiments using newer models:
 
-LLaMA 3 -> Fine-tuning done
+LLaMA 3 -> Script ready, first fine-tuning done
 
-LLaMA 4
+LLaMA 4 -> Script ready
 
-Mistral
+Mistral -> Script ready, first fine-tuning done
 
-Qwen
+Qwen 2.5 -> Script ready, first fine-tuning done
 
 (Optionally) GPT-4 / Claude / Gemini for comparison
 

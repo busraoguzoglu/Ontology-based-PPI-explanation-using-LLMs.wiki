@@ -52,9 +52,25 @@ Pred: {'binds', 'activated'} | Raw=', binds, activated'
 
 ### One Shot
 
-
+{'precision': 0.4, 'recall': 0.3913, 'f1': 0.3956, 'tp': 18, 'fp': 27, 'fn': 28}
 
 ### Few Shot
+
+=== FEW-SHOT (k=5) KEYWORD-LEVEL ===
+{'precision': 0.4318, 'recall': 0.413, 'f1': 0.4222, 'tp': 19, 'fp': 25, 'fn': 27}
+
+Sentence: In addition to the typical [PROTEIN1] sigmaB [/PROTEIN1]-dependent, stress- and starvation-inducible pattern, [PROTEIN2] yvyD [/PROTEIN2] is also induced in response to amino acid depletion.
+Gold: {'dependent', 'inducible'}
+Pred: {'none'} | Raw='none'
+
+Sentence: We overproduced and purified sigma(X) from Escherichia coli and demonstrate that in vitro, both sigma(A) and [PROTEIN1] sigma(X) [/PROTEIN1] holoenzymes recognize promoter elements within the sigX-[PROTEIN2] ypuN [/PROTEIN2] control region.
+Gold: {'promoter', 'recognize'}
+Pred: {'recognize'} | Raw='recognize'
+
+Sentence: The sigmaB-dependent promoter drives expression of yvyD under stress conditions and after glucose starvation, whereas a [PROTEIN1] sigmaH [/PROTEIN1]-dependent promoter is responsible for [PROTEIN2] yvyD [/PROTEIN2] transcription following amino acid limitation.
+Gold: {'promoter', 'dependent', 'drives', 'expression'}
+Pred: {'responsible', 'dependent', 'drives', 'transcription'} | Raw='dependent, drives, responsible, transcription'
+
 
 ### Fine Tuning
 

@@ -6,6 +6,47 @@ This page will have numerical results
 
 ### Zero Shot
 
+**Raw scores and examples,  without lemmatization and ID Matching**
+
+=== ZERO-SHOT KEYWORD-LEVEL ===
+
+{'precision': 0.2703, 'recall': 0.2174, 'f1': 0.241, 'tp': 10, 'fp': 27, 'fn': 36}
+
+Sentence: In addition to the typical [PROTEIN1] sigmaB [/PROTEIN1]-dependent, stress- and starvation-inducible pattern, [PROTEIN2] yvyD 
+[/PROTEIN2] is also induced in response to amino acid depletion.
+
+Gold: {'dependent', 'inducible'}
+
+Pred: {'induced', 'dependent'} | Raw=',dependent, induced'
+
+
+Sentence: We overproduced and purified sigma(X) from Escherichia coli and demonstrate that in vitro, both sigma(A) and [PROTEIN1] sigma(X) [/PROTEIN1] holoenzymes recognize promoter elements within the sigX-[PROTEIN2] ypuN [/PROTEIN2] control region.
+
+Gold: {'recognize', 'promoter'}
+
+Pred: {'recognize'} | Raw='recognize'
+
+
+Sentence: The sigmaB-dependent promoter drives expression of yvyD under stress conditions and after glucose starvation, whereas a [PROTEIN1] sigmaH [/PROTEIN1]-dependent promoter is responsible for [PROTEIN2] yvyD [/PROTEIN2] transcription following amino acid limitation.
+
+Gold: {'dependent', 'drives', 'expression', 'promoter'}
+
+Pred: {'dependent', 'transcription'} | Raw=',dependent, transcription'
+
+
+Sentence: Three new [PROTEIN1] sigmaB [/PROTEIN1]-dependent genes (ydaE, [PROTEIN2] ydaG [/PROTEIN2] and yfkM) encoding proteins with still unknown functions were also described.
+
+Gold: {'dependent'}
+
+Pred: {'depends'} | Raw=', depends'
+
+
+Sentence: Transcription of the cotB, cotC, and [PROTEIN2] cotX [/PROTEIN2] genes by final [PROTEIN1] sigma(K) [/PROTEIN1] RNA polymerase is activated by a small, DNA-binding protein called GerE.
+
+Gold: {'transcription'}
+
+Pred: {'binds', 'activated'} | Raw=', binds, activated'
+
 ### Few Shot
 
 ### Fine Tuning

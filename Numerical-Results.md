@@ -8,9 +8,9 @@ This page will have numerical results
 
 **Raw scores and examples,  without lemmatization and ID Matching**
 
-=== ZERO-SHOT KEYWORD-LEVEL ===
+**=== ZERO-SHOT KEYWORD-LEVEL ===**
 
-{'precision': 0.2703, 'recall': 0.2174, 'f1': 0.241, 'tp': 10, 'fp': 27, 'fn': 36}
+**{'precision': 0.2703, 'recall': 0.2174, 'f1': 0.241, 'tp': 10, 'fp': 27, 'fn': 36}**
 
 Sentence: In addition to the typical [PROTEIN1] sigmaB [/PROTEIN1]-dependent, stress- and starvation-inducible pattern, [PROTEIN2] yvyD 
 [/PROTEIN2] is also induced in response to amino acid depletion.

@@ -50,6 +50,8 @@ Pred: {'binds', 'activated'} | Raw=', binds, activated'
 
 **With Lemmatization and ID Matching**
 
+### One Shot
+
 
 
 ### Few Shot

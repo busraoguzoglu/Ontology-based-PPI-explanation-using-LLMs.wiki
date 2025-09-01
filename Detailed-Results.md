@@ -245,3 +245,14 @@ Pred: {'none'} | Raw='none'
 Sentence: Transcription of the cotB, cotC, and [PROTEIN2] cotX [/PROTEIN2] genes by final [PROTEIN1] sigma(K) [/PROTEIN1] RNA polymerase is activated by a small, DNA-binding protein called GerE.
 Gold: {'transcription'}
 Pred: {'activated', 'transcription'} | Raw='transcription, activated'
+
+
+
+***
+
+##  Mistral-8x22b
+
+
+***
+
+## Gemma 2

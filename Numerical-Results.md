@@ -170,8 +170,37 @@ Pred: {'binds', 'activation'} | Raw='activation, binds'
 
 ### Zero Shot
 
+=== ZERO-SHOT (Qwen3-4B-Instruct-2507) ===
+{'precision': 0.2093, 'recall': 0.1957, 'f1': 0.2022, 'tp': 9, 'fp': 34, 'fn': 37}
+
 ### One Shot
 
+=== ONE-SHOT (k=1) ===
+{'precision': 0.3261, 'recall': 0.3261, 'f1': 0.3261, 'tp': 15, 'fp': 31, 'fn': 31}
+
 ### Few Shot
+
+=== FEW-SHOT (k=5) ===
+{'precision': 0.46, 'recall': 0.5, 'f1': 0.4792, 'tp': 23, 'fp': 27, 'fn': 23}
+
+Sentence: In addition to the typical [PROTEIN1] sigmaB [/PROTEIN1]-dependent, stress- and starvation-inducible pattern, [PROTEIN2] yvyD [/PROTEIN2] is also induced in response to amino acid depletion.
+Gold: {'dependent', 'inducible'}
+Pred: {'induced'} | Raw='induced'
+
+Sentence: We overproduced and purified sigma(X) from Escherichia coli and demonstrate that in vitro, both sigma(A) and [PROTEIN1] sigma(X) [/PROTEIN1] holoenzymes recognize promoter elements within the sigX-[PROTEIN2] ypuN [/PROTEIN2] control region.
+Gold: {'promoter', 'recognize'}
+Pred: {'recognize', 'control'} | Raw='recognize, control'
+
+Sentence: The sigmaB-dependent promoter drives expression of yvyD under stress conditions and after glucose starvation, whereas a [PROTEIN1] sigmaH [/PROTEIN1]-dependent promoter is responsible for [PROTEIN2] yvyD [/PROTEIN2] transcription following amino acid limitation.
+Gold: {'promoter', 'dependent', 'drives', 'expression'}
+Pred: {'responsible', 'transcription', 'drives'} | Raw='drives, responsible, transcription'
+
+Sentence: Three new [PROTEIN1] sigmaB [/PROTEIN1]-dependent genes (ydaE, [PROTEIN2] ydaG [/PROTEIN2] and yfkM) encoding proteins with still unknown functions were also described.
+Gold: {'dependent'}
+Pred: {'none'} | Raw='none'
+
+Sentence: Transcription of the cotB, cotC, and [PROTEIN2] cotX [/PROTEIN2] genes by final [PROTEIN1] sigma(K) [/PROTEIN1] RNA polymerase is activated by a small, DNA-binding protein called GerE.
+Gold: {'transcription'}
+Pred: {'binds', 'transcription', 'activates'} | Raw='activates, transcription, binds'
 
 ### Fine Tuning

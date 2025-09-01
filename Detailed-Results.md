@@ -213,8 +213,35 @@ Pred: {'binds', 'transcription', 'activates'} | Raw='activates, transcription, b
 
 ### Zero Shot
 
+=== ZERO-SHOT (Qwen3-4B-Instruct-2507) ===
+{'precision': 0.1961, 'recall': 0.2174, 'f1': 0.2062, 'tp': 10, 'fp': 41, 'fn': 36}
+
 ### One Shot
+
+=== ONE-SHOT (k=1) ===
+{'precision': 0.209, 'recall': 0.3043, 'f1': 0.2478, 'tp': 14, 'fp': 53, 'fn': 32}
 
 ### Few Shot
 
-### Fine Tuning
+=== FEW-SHOT (k=5) ===
+{'precision': 0.3704, 'recall': 0.4348, 'f1': 0.4, 'tp': 20, 'fp': 34, 'fn': 26}
+
+Sentence: In addition to the typical [PROTEIN1] sigmaB [/PROTEIN1]-dependent, stress- and starvation-inducible pattern, [PROTEIN2] yvyD [/PROTEIN2] is also induced in response to amino acid depletion.
+Gold: {'inducible', 'dependent'}
+Pred: {'none'} | Raw='none'
+
+Sentence: We overproduced and purified sigma(X) from Escherichia coli and demonstrate that in vitro, both sigma(A) and [PROTEIN1] sigma(X) [/PROTEIN1] holoenzymes recognize promoter elements within the sigX-[PROTEIN2] ypuN [/PROTEIN2] control region.
+Gold: {'recognize', 'promoter'}
+Pred: {'recognize', 'holoenzymes'} | Raw='recognize, holoenzymes'
+
+Sentence: The sigmaB-dependent promoter drives expression of yvyD under stress conditions and after glucose starvation, whereas a [PROTEIN1] sigmaH [/PROTEIN1]-dependent promoter is responsible for [PROTEIN2] yvyD [/PROTEIN2] transcription following amino acid limitation.
+Gold: {'promoter', 'drives', 'dependent', 'expression'}
+Pred: {'responsible', 'transcription', 'dependent'} | Raw='dependent, responsible, transcription'
+
+Sentence: Three new [PROTEIN1] sigmaB [/PROTEIN1]-dependent genes (ydaE, [PROTEIN2] ydaG [/PROTEIN2] and yfkM) encoding proteins with still unknown functions were also described.
+Gold: {'dependent'}
+Pred: {'none'} | Raw='none'
+
+Sentence: Transcription of the cotB, cotC, and [PROTEIN2] cotX [/PROTEIN2] genes by final [PROTEIN1] sigma(K) [/PROTEIN1] RNA polymerase is activated by a small, DNA-binding protein called GerE.
+Gold: {'transcription'}
+Pred: {'activated', 'transcription'} | Raw='transcription, activated'

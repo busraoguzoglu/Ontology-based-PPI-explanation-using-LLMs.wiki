@@ -204,3 +204,17 @@ Gold: {'transcription'}
 Pred: {'binds', 'transcription', 'activates'} | Raw='activates, transcription, binds'
 
 ### Fine Tuning
+
+
+***
+
+
+## Qwen3-30B-A3B-Instruct-2507
+
+### Zero Shot
+
+### One Shot
+
+### Few Shot
+
+### Fine Tuning

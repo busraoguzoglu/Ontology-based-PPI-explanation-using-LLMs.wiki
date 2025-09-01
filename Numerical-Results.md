@@ -1,6 +1,4 @@
-Results Table
 
-# Numerical Results Summary
 
 | Model                       | Setting   | Precision | Recall  | F1     | TP  | FP  | FN  |
 |-----------------------------|-----------|-----------|---------|--------|-----|-----|-----|

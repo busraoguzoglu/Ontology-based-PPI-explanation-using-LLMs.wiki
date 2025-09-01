@@ -6,7 +6,7 @@
 |                             | One Shot  | 0.4000    | 0.3913  | 0.3956 | 18  | 27  | 28  |
 |                             | Few Shot  | 0.4318    | 0.4130  | 0.4222 | 19  | 25  | 27  |
 |                             | Fine Tune | 0.7447    | 0.7609  | 0.7527 | 35  | 12  | 11  |
-| **Llama 3.3 70B**           | Zero Shot | |   | | | | |
+| **Llama-3.2-3B-Instruct**   | Zero Shot | |   | | | | |
 |                             | One Shot  | |   | | | | |
 |                             | Few Shot  | |   | | | | |
 |                             | Fine Tune | -| -       | -      | -   | -   | -   |

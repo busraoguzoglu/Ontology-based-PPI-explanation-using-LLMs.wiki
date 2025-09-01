@@ -103,3 +103,34 @@ Pred: {'transcription'} | Raw='transcription'
 
 ## Mistral 7B Instruct v0.2
 
+### Zero Shot
+
+=== ZERO-SHOT (Mistral-7B-Instruct-v0.2) KEYWORD-LEVEL ===
+**{'precision': 0.0877, 'recall': 0.1087, 'f1': 0.0971, 'tp': 5, 'fp': 52, 'fn': 41}**
+
+Sentence: In addition to the typical [PROTEIN1] sigmaB [/PROTEIN1]-dependent, stress- and starvation-inducible pattern, [PROTEIN2] yvyD [/PROTEIN2] is also induced in response to amino acid depletion.
+Gold: {'dependent', 'inducible'}
+Pred: {'induced', 'transcription', 'response'} | Raw='transcription, response, induced'
+
+Sentence: We overproduced and purified sigma(X) from Escherichia coli and demonstrate that in vitro, both sigma(A) and [PROTEIN1] sigma(X) [/PROTEIN1] holoenzymes recognize promoter elements within the sigX-[PROTEIN2] ypuN [/PROTEIN2] control region.
+Gold: {'recognize', 'promoter'}
+Pred: {'binds', 'recognizes'} | Raw='recognizes, binds'
+
+Sentence: The sigmaB-dependent promoter drives expression of yvyD under stress conditions and after glucose starvation, whereas a [PROTEIN1] sigmaH [/PROTEIN1]-dependent promoter is responsible for [PROTEIN2] yvyD [/PROTEIN2] transcription following amino acid limitation.
+Gold: {'dependent', 'expression', 'drives', 'promoter'}
+Pred: {'transcription', 'depends'} | Raw='transcription, depends'
+
+Sentence: Three new [PROTEIN1] sigmaB [/PROTEIN1]-dependent genes (ydaE, [PROTEIN2] ydaG [/PROTEIN2] and yfkM) encoding proteins with still unknown functions were also described.
+Gold: {'dependent'}
+Pred: {'transcription', 'depends'} | Raw='transcription, depends'
+
+Sentence: Transcription of the cotB, cotC, and [PROTEIN2] cotX [/PROTEIN2] genes by final [PROTEIN1] sigma(K) [/PROTEIN1] RNA polymerase is activated by a small, DNA-binding protein called GerE.
+Gold: {'transcription'}
+Pred: {'none. in this sentence', 'there is no direct interaction mentioned between [protein1] rna polymerase and [protein2] cot'} | Raw='none. In this sentence, there is no direct interaction mentioned between [PROTEIN1] RNA polymerase and [PROTEIN2] cot'
+
+
+### One Shot 
+
+### Few Shot
+
+### Fine Tuning

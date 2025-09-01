@@ -255,4 +255,4 @@ Pred: {'activated', 'transcription'} | Raw='transcription, activated'
 
 ***
 
-## Gemma 2
+## gemma-3-4b-it

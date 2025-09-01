@@ -255,7 +255,7 @@ Pred: {'activated', 'transcription'} | Raw='transcription, activated'
 
 ***
 
-## google/gemma-3-1b-pt
+## google/gemma-3-1b-it
 
 
 

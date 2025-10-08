@@ -2,7 +2,8 @@ Example Results:
 
 Dataset: https://huggingface.co/datasets/bigbio/bioinfer
 
-`DatasetDict({
+``
+DatasetDict({
     train: Dataset({
         features: ['sentence', 'h', 't', 'label'],
         num_rows: 3459
@@ -12,4 +13,5 @@ Dataset: https://huggingface.co/datasets/bigbio/bioinfer
         num_rows: 728
     })
 })
-Sample: {'sentence': 'alpha-catenin inhibits beta-catenin signaling by preventing formation of a beta-catenin*T-cell factor*DNA complex.', 'h': 'T-cell factor', 't': 'alpha-catenin', 'label': 'interaction'}`
+Sample: {'sentence': 'alpha-catenin inhibits beta-catenin signaling by preventing formation of a beta-catenin*T-cell factor*DNA complex.', 'h': 'T-cell factor', 't': 'alpha-catenin', 'label': 'interaction'}
+``

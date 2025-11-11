@@ -1,6 +1,6 @@
 **Interaction Type Assignment Documentation**
 
-This section explains how interaction types from the INO ontology were assigned to protein–protein interactions (PPIs) extracted from the BioInfer dataset.
+This section explains how interaction types from the INO ontology were assigned to protein–protein interactions (PPIs) extracted from the BioInfer dataset. (https://github.com/bengisucam/PPI_datasets/blob/main/PROTEIN_INO/annotations.txt)
 
 Each example includes:
 

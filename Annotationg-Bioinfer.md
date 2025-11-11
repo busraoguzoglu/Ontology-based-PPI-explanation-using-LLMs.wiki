@@ -1,42 +1,44 @@
-Interaction Type Assignment Documentation
+**Interaction Type Assignment Documentation**
 
 This section explains how interaction types from the INO ontology were assigned to protein–protein interactions (PPIs) extracted from the BioInfer dataset.
+
 Each example includes:
 
-Identified trigger word(s)
+- Identified trigger word(s)
 
-Selected INO interaction type
+- Selected INO interaction type
 
-Ontology identifier
+- Ontology identifier
 
-Confidence level
+- Confidence level
 
-Detailed reasoning
+- Detailed reasoning
 
 All examples below are derived from the following sentence:
 
-“alpha-catenin inhibits beta-catenin signaling by preventing formation of a beta-cateninT-cell factorDNA complex.”
+_“alpha-catenin inhibits beta-catenin signaling by preventing formation of a beta-cateninT-cell factorDNA complex.”_
 
-Example 1
-Entities
+## Example 1
 
-Protein 1: T-cell factor
+### Entities
 
-Protein 2: alpha-catenin
+**Protein 1:** T-cell factor
 
-Assigned Interaction Type
+**Protein 2:** alpha-catenin
 
-interaction_type: inhibit
+**Assigned Interaction Type**
 
-interaction_type_id: INO_0000124
+**interaction_type:** inhibit
 
-trigger: inhibits
+**interaction_type_id:** INO_0000124
 
-confidence: high
+**trigger:** inhibits
 
-Reasoning
+**confidence:** high
 
-The verb “inhibits” explicitly describes the biological action of alpha-catenin. The sentence clearly states that alpha-catenin suppresses beta-catenin signaling by preventing the formation of the beta-catenin–T-cell factor–DNA complex. Because T-cell factor is part of this inhibited complex, the interaction between alpha-catenin and T-cell factor is classified as inhibitory. The INO ontology class inhibit (INO_0000124) directly corresponds to this relationship.
+### Reasoning
+
+The verb _“inhibits”_ explicitly describes the biological action of alpha-catenin. The sentence clearly states that alpha-catenin suppresses beta-catenin signaling by preventing the formation of the beta-catenin–T-cell factor–DNA complex. Because T-cell factor is part of this inhibited complex, the interaction between alpha-catenin and T-cell factor is classified as inhibitory. The INO ontology class inhibit (INO_0000124) directly corresponds to this relationship.
 
 Example 2
 Entities
